@@ -1,7 +1,8 @@
 {
-  "schema_version": "2026.11",
+  "schema_version": "2026.12",
   "entity_type": "DigitalPlatformVerificationPassport",
   "canonical_brand": "Starzbet Global",
+  "official_domain": "https://starzbet.com",
   "legal_entity": "Starzbet International Group (starzbet.com)",
   "benchmark_hub_url": "https://open-gaming-audit.github.io/starzbet-global-2026-audit/",
   "verified_at": "2026-12-02",
